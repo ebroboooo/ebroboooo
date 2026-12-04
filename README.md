@@ -1,55 +1,25 @@
-# Hi, I'm Ebram 👋
+# مرحباً، أنا إبرام شريف 👋
+### Ebram Sherif | Small-business software, Arabic-first
 
-I'm a developer focused on building AI-powered business automation and custom workflow solutions that help businesses save time, reduce manual work, and improve efficiency.
+أبني برامج بسيطة وعملية للمحلات والأعمال الصغيرة، بواجهة عربية (RTL) وتشتغل بدون تعقيد.
+I build practical software for small businesses, with Arabic RTL interfaces first.
 
-## What I Build
+## أعمالي | What I've built
 
-* 🤖 AI Automation Systems
-* ⚙️ Custom n8n Workflows
-* 🐍 Python Applications
-* 💬 Telegram & WhatsApp Bots
-* 🔥 Firebase Applications
-* 🌐 React Web Applications
-* 📊 Business Dashboards
-* 📄 OCR & Document Automation
-* 🛒 Inventory & POS Systems
+| Project | What it is | Demo |
+|---|---|---|
+| [LoungeLink POS](https://github.com/ebroboooo/PlayStation-Lounge-POS) | POS for PlayStation lounges: room timers, canteen, billing, reports. Windows offline package included | [Live](https://play-station-lounge-pos.vercel.app) |
+| [QR Menu](https://github.com/ebroboooo/qr-menu) | Digital menu for restaurants and cafes with owner dashboard and QR generator | [Live](https://qr-menu-ochre-eight.vercel.app) |
+| [SmileCare](https://github.com/ebroboooo/smilecare-pro) | Dental clinic management: patients, appointments, payments, tooth chart | [Live](https://smilecarecloud.vercel.app) |
+| [ImmigrationFlow](https://github.com/ebroboooo/ImmigrationFlow-Pro) | CRM demo with lead pipeline, tasks and analytics | [Live](https://immigration-flow-pro.vercel.app) |
 
-## Tech Stack
+Demos keep data in your browser only. They are samples, not hosted client systems.
 
-* Python
-* JavaScript
-* React
-* Firebase
-* n8n
-* Node.js
-* Git & GitHub
-* REST APIs
-* SQL
-* HTML & CSS
+## Tech
+TypeScript, React, Vite, Tailwind, Firebase, Python, HTML/CSS
 
-## Featured Projects
-
-I'm actively building real-world automation projects, including:
-
-* AI Customer Support Automation
-* Telegram Reservation System
-* Inventory Management Dashboard
-* Document Processing & OCR Automation
-* Business Workflow Automation
-* POS & Business Management Systems
-
-## Currently Learning
-
-I'm continuously improving my skills in:
-
-* AI Agents
-* Advanced Workflow Automation
-* Large Language Models (LLMs)
-* Cloud Deployment
-* API Integrations
-
-## Let's Connect
-
-I'm always interested in collaborating on automation, AI, and business software projects.
-
-Thank you for visiting my GitHub profile!
+## تواصل | Contact
+- Portfolio: https://ebram-sherif.vercel.app
+- Fiverr: https://www.fiverr.com/ebram_sherif
+- Khamsat: https://khamsat.com/user/ebramvibecoder
+- LinkedIn: https://www.linkedin.com/in/ebram-sherif-999337221
